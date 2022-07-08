@@ -1,4 +1,4 @@
 Welcome to the rawocop wiki!
 
-Requirements
+[Requirements](https://github.com/proteomicsunitcrg/rawocop/wiki/Requirements)
 Installation
