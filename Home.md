@@ -8,8 +8,8 @@ rawocop works in a PC with Windows. Full stop. But if you unlikely have any issu
 
 And that's all. 
 
-Installation 
+## Installation 
 
-Configuration 
+## Configuration 
 
 
