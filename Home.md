@@ -21,4 +21,16 @@ program and potentially harmful, run it anyway.
 
 ## Configuration 
 
+* Fill in the "Root folders location":
+ * Click to "Input folder" and select the folder where the raw files are. Could be the "XCalibur\data" folder, for instance.   
+ * Click to "Backup folder" and select the folder where you want to copy 
 
+* Check/Uncheck "Enable backup folders":
+
+* Check/Uncheck "Discard QCloud files": 
+
+* Review "Summary": 
+
+* Finaly click at “START backuping!”. This means that the program will monitor new raw files at your local data folder and will move them automatically. 
+
+Important note: this program needs to be always running. If you reboot your computer please reload it.
