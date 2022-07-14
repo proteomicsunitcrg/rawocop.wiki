@@ -10,7 +10,7 @@ And that's all.
 
 ## Installation 
 
-* Just download the .zip file at this link, uncompress it in a folder.
+* Just download the last .zip release at this link https://github.com/proteomicsunitcrg/rawocop/releases and uncompress it in a folder.
 * Place the uncompressed folder at some easily accessible location, e.g. the Desktop.
 * Double click rawocop.exe file. 
 
