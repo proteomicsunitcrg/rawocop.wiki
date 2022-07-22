@@ -31,8 +31,7 @@ program and potentially harmful, run it anyway.
    * Click to "Discard QCloud files" to DO NOT backup QCloud files, that is, files with "QC01" or "QC02" in its filename. 
    ![enable2](https://user-images.githubusercontent.com/1679820/180422261-38719268-53f9-4d00-92d4-a9e690212baf.png)
 
-* Review "Summary". Check in this panel the original folder (where are the original RAW files) and where are they goling to be copied. 
-   ![summary](https://user-images.githubusercontent.com/1679820/180421718-9d103b80-76dd-4190-8a8f-229f8af4b730.png)
+* Review "Summary". Check in this panel the original folder (where are the original RAW files) and where are they goling to be copied. ![summary](https://user-images.githubusercontent.com/1679820/180421718-9d103b80-76dd-4190-8a8f-229f8af4b730.png)
 
 * Finaly click at “START backuping!”. This means that the program will monitor new raw files at your local data folder and will move them automatically. 
 
