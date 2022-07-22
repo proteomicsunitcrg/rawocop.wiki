@@ -24,12 +24,13 @@ program and potentially harmful, run it anyway.
 * Fill in the "Root folders location":
    * Click to "Input folder" and select the folder where the raw files are. Could be the "C:\XCalibur\data" folder, for instance.   
    * Click to "Backup folder" and select the folder where you want to move your files. Could be the "C:\backup" folder, for instance.   
-   ![root](https://user-images.githubusercontent.com/1679820/180418119-bc155ea4-3957-4f34-9ea8-6c8dca9f629c.jpg)
+   ![root2](https://user-images.githubusercontent.com/1679820/180422030-a7110306-8096-4a42-bf56-ac313f1ab816.png)
+
 * Check/Uncheck "Enable backup folders" and/or Check/Uncheck "Discard QCloud files":
-   * ![enable](https://user-images.githubusercontent.com/1679820/180419047-bfd34896-74ff-466a-b1ab-496a577d690a.jpg)
    * Click to "Enable backup folders" if you want to backup your files to a set of subfolders that is automatically created by reading the RAW files. For instance, you can configure rawocop to backup the files to "C:\backup\Instrument name\YYMM", where "Instrument name" could be "orbitrap_exploris" and "YYMM" the current year and month "2207". So the final folder where the RAW files will be moved is "C:\backup\orbitrap_exploris\2207".  
-   ![subfolders](https://user-images.githubusercontent.com/1679820/180420734-2d75c1ec-5d6b-400a-8a2e-339e69d7e0a7.png)
    * Click to "Discard QCloud files" to DO NOT backup QCloud files, that is, files with "QC01" or "QC02" in its filename. 
+   ![enable2](https://user-images.githubusercontent.com/1679820/180422261-38719268-53f9-4d00-92d4-a9e690212baf.png)
+
 * Review "Summary". Check in this panel the original folder (where are the original RAW files) and where are they goling to be copied. 
 ![summary](https://user-images.githubusercontent.com/1679820/180421718-9d103b80-76dd-4190-8a8f-229f8af4b730.png)
 
