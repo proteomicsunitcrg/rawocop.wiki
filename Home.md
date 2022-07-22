@@ -37,3 +37,16 @@ program and potentially harmful, run it anyway.
 * Finaly click at “START backuping!”. This means that the program will monitor new raw files at your local data folder and will move them automatically. 
 
 Important note: this program needs to be always running. If you reboot your computer please reload it.
+
+## Rawocop checks
+
+Rawocop does not perform the backup if: 
+
+* The file is in use or locked by another program (for instance, you have it opened in the XCalibur viewer or is in acquisition process). 
+* Rawocop does not have permissions to create the backup folder. 
+* If the RAW file has no MS data. 
+* If the file already exist in the backup folder. 
+* Does not copy for very big files (> 10 GB). 
+* Does not copy for very small files (< 10 MB). 
+
+
