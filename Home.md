@@ -44,8 +44,8 @@ Rawocop does not perform the backup if the RAW file:
 * Is in use or locked by another program (for instance, you have it opened in the XCalibur viewer or is in acquisition process). 
 * Rawocop does not have permissions to create the backup folder. 
 * Has no MS data. 
-* Already exists in the backup folder. 
+* Already exists in the backup folder. If not, then performs the backup.
 * Is very big (> 10 GB). 
-* Is very small files (< 10 MB). 
+* Is very small (< 10 MB). 
 
 
