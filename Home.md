@@ -55,5 +55,5 @@ You can also install the rawocop alongside the QSample to send your RAW files to
 1) In your queue manager (typically Thermo Tune software), add a fourth column that will include the name of the database associated with the sample organism. The name should be exactly the same as defined in [the database folder of QSample](https://github.com/proteomicsunitcrg/atlas/blob/354cdb11674dd6f33b3c04c1a0b068be0e8b5855/conf/defaultlab.config#L9). For instance, if the FASTA is in the folder `/home/username/databases/SP_human/current/sp_human_04_2023.fasta`, you'll put in the Thermo Tune software "SP_Human". 
 [pending screenshots of Thermo Tune]. 
 2) Install and configure the rawocop in your preferred Windows computer. 
-3) Make sure
+3) Make sure to configure the rawocop 
 
