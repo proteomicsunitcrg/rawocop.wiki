@@ -29,7 +29,9 @@ program and potentially harmful, run it anyway.
 * Check/Uncheck "Enable backup folders" and/or Check/Uncheck "Discard QCloud files":
    * Click to "Enable backup folders" if you want to backup your files to a set of subfolders that is automatically created by reading the RAW files. For instance, you can configure rawocop to backup the files to "C:\backup\Instrument name\YYMM", where "Instrument name" could be "orbitrap_exploris" and "YYMM" the current year and month "2207". So the final folder where the RAW files will be moved is "C:\backup\orbitrap_exploris\2207".  
    * Click to "Discard QCloud files" to DO NOT backup QCloud files, that is, files with "QC01" or "QC02" in its filename. 
-   ![enable2](https://user-images.githubusercontent.com/1679820/180422261-38719268-53f9-4d00-92d4-a9e690212baf.png)
+   * If you are using RAWocop together with QSample, you must enable the "Append database to QSample". Please check this decicated documentation to install RAWocop alongside QSample. 
+![2023-01-26 15_40_23-Window](https://user-images.githubusercontent.com/1679820/214864639-684f2914-f7e9-41b4-a1f9-cc31ce40c99d.png)
+
 * Review "Summary". Check in this panel the original folder (where are the original RAW files) and where are they going to be copied.
    * For instance: 
    ![summary](https://user-images.githubusercontent.com/1679820/180421718-9d103b80-76dd-4190-8a8f-229f8af4b730.png)
@@ -47,5 +49,7 @@ Rawocop does not perform the backup if the RAW file:
 * Already exists in the backup folder. 
 * Is very big (> 10 GB). 
 * Is very small (< 10 MB). 
+
+## Rawocop + QSample
 
 
