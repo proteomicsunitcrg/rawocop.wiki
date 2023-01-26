@@ -56,5 +56,6 @@ You can also install the rawocop alongside the QSample to send your RAW files to
 [pending screenshots of Thermo Tune]. 
 2) Install and configure the rawocop in your preferred Windows computer. 
 3) Make sure to configure the rawocop "Move files from" where the QSample RAW files are stored. 
-4) Check the 
+4) Enable the "Append database to QSample" checkbox. 
+5) Operate the rawocop as described in this documentation.  
 
