@@ -64,9 +64,9 @@ So when you planify the queue, **you must fill in the "Database" for the files y
 
 ![xcalibur_hihglight](https://user-images.githubusercontent.com/1679820/215071666-2204560b-8425-4ec8-8f5f-59520edeea82.png)
 
-![important](https://user-images.githubusercontent.com/1679820/215092840-21873200-523a-4109-b267-864818d8313d.png)
- You must also put your sample filename 
-![filename_short](https://user-images.githubusercontent.com/1679820/215092905-12c598a0-ffea-4616-8fed-1aadd9cb37eb.png)
+
+![warning](https://user-images.githubusercontent.com/1679820/215093219-257a3a49-30ff-4c72-85d6-da2f35167079.png)
+ You must also put your sample filename ![filename_short](https://user-images.githubusercontent.com/1679820/215092905-12c598a0-ffea-4616-8fed-1aadd9cb37eb.png)
  according [the request to which it belongs](https://github.com/proteomicsunitcrg/qsample-server/wiki/Create-a-new-request). For instance, `2023MQ001_sample1`.
 
 3) [Install and configure](https://github.com/proteomicsunitcrg/rawocop/wiki#installation) the rawocop in your preferred Windows computer. Make sure to configure the rawocop "Backup" folder 
