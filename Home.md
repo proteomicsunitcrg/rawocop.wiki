@@ -68,7 +68,7 @@ And add a new column labeled as "Database":
 
 ![warning](https://user-images.githubusercontent.com/1679820/215093219-257a3a49-30ff-4c72-85d6-da2f35167079.png)
  You must also put your sample filename ![filename_short](https://user-images.githubusercontent.com/1679820/215092905-12c598a0-ffea-4616-8fed-1aadd9cb37eb.png)
- according [the request to which it belongs](https://github.com/proteomicsunitcrg/qsample-server/wiki/Create-a-new-request). For instance, `2023MQ001_sample1`.
+ according [the request to which it belongs](https://github.com/proteomicsunitcrg/qsample-server/wiki/Create-a-new-request). For instance, `2023MQ001_sample1`. Do not use any character different from underscore "_" in the filename.
 
 3) [Install and configure](https://github.com/proteomicsunitcrg/rawocop/wiki#installation) the rawocop in your preferred Windows computer. Make sure to configure the rawocop "Backup" folder 
 ![backup_folder](https://user-images.githubusercontent.com/1679820/215075008-bf3a5fc7-a67e-4f5d-aae5-daad1e0dfad4.png)
