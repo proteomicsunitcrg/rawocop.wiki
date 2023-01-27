@@ -49,31 +49,3 @@ Rawocop does not perform the backup if the RAW file:
 * Already exists in the backup folder. 
 * Is very big (> 10 GB). 
 * Is very small (< 10 MB). 
-
-## Install rawocop alongside QSample
-
-1) In your queue manager (typically Thermo Scientific XCalibur), add a column that must include the name of the database associated with the sample organism. For this, click on the top menu option Change > Column arragement...
-
-![column_arrangement](https://user-images.githubusercontent.com/1679820/215072016-40463d82-85a7-4375-9952-efdfeecdf4f0.png)
-
-And add a new column labeled as "Database": 
-
-![Screenshot from 2023-01-27 12-12-26](https://user-images.githubusercontent.com/1679820/215072898-693a7bc0-8042-4fef-b02a-64679bd3960c.png)
-
-![warning](https://user-images.githubusercontent.com/1679820/215093357-67e20992-0885-4511-aed9-97153fdd8dd3.png)
- So when you plan the queue, **you must fill in the "Database" column 
-![database_column](https://user-images.githubusercontent.com/1679820/215104143-3157b1b4-2924-4b15-901e-edb819d25dc5.png)
- for the files you want to monitor within the QSample**, with the name defined in [the database folder of QSample](https://github.com/proteomicsunitcrg/atlas/blob/354cdb11674dd6f33b3c04c1a0b068be0e8b5855/conf/defaultlab.config#L9). For instance, if the FASTA is in the folder `/home/username/databases/SP_human/current/sp_human_04_2023.fasta`, you'll put in the Thermo Scientific XCalibur software the "SP_Human". 
-
-![xcalibur_hihglight](https://user-images.githubusercontent.com/1679820/215071666-2204560b-8425-4ec8-8f5f-59520edeea82.png)
-
-![warning](https://user-images.githubusercontent.com/1679820/215093219-257a3a49-30ff-4c72-85d6-da2f35167079.png)
- You must also put your sample filename ![filename_short](https://user-images.githubusercontent.com/1679820/215092905-12c598a0-ffea-4616-8fed-1aadd9cb37eb.png)
- according [the request to which it belongs](https://github.com/proteomicsunitcrg/qsample-server/wiki/Create-a-new-request). For instance, `2023MQ001_sample1`. Do not use any character different from underscore "_" in the filename.
-
-3) [Install and configure](https://github.com/proteomicsunitcrg/rawocop/wiki#installation) the rawocop in your preferred Windows computer. Make sure to configure the rawocop "Backup" folder 
-![backup_folder](https://user-images.githubusercontent.com/1679820/215075008-bf3a5fc7-a67e-4f5d-aae5-daad1e0dfad4.png)
- in the `incoming_folder` of the [bioinformatics pipeline](https://github.com/proteomicsunitcrg/atlas/blob/main/assets/defaultlab_run_modes.csv). Also remember to check the "Append database to QSample" checkbox 
-![append_checked](https://user-images.githubusercontent.com/1679820/215075066-f8a77af8-0941-41e6-b025-915ba75266b5.png)
-. 
-
