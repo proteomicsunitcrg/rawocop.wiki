@@ -50,10 +50,20 @@ Rawocop does not perform the backup if the RAW file:
 * Is very big (> 10 GB). 
 * Is very small (< 10 MB). 
 
-## Rawocop + QSample
-You can also install the rawocop alongside the QSample to send your RAW files to the pipeline. For this: 
-1) In your queue manager (typically Thermo Tune software), add a fourth column that will include the name of the database associated with the sample organism. The name should be exactly the same as defined in [the database folder of QSample](https://github.com/proteomicsunitcrg/atlas/blob/354cdb11674dd6f33b3c04c1a0b068be0e8b5855/conf/defaultlab.config#L9). For instance, if the FASTA is in the folder `/home/username/databases/SP_human/current/sp_human_04_2023.fasta`, you'll put in the Thermo Tune software "SP_Human". 
-[pending screenshots of Thermo Tune]. 
+## Install rawocop alongside QSample
+
+1) In your queue manager (typically Thermo Scientific XCalibur), add a column that must include the name of the database associated with the sample organism. For this, click on the top menu option Change > Column arragement...
+
+![column_arrangement](https://user-images.githubusercontent.com/1679820/215072016-40463d82-85a7-4375-9952-efdfeecdf4f0.png)
+
+And add a new column labeled as "Database": 
+
+![Screenshot from 2023-01-27 12-12-26](https://user-images.githubusercontent.com/1679820/215072898-693a7bc0-8042-4fef-b02a-64679bd3960c.png)
+
+So when you planify the queue, you must fill in the "Database" with the name defined in [the database folder of QSample](https://github.com/proteomicsunitcrg/atlas/blob/354cdb11674dd6f33b3c04c1a0b068be0e8b5855/conf/defaultlab.config#L9). For instance, if the FASTA is in the folder `/home/username/databases/SP_human/current/sp_human_04_2023.fasta`, you'll put in the Thermo Tune software "SP_Human": 
+
+![xcalibur_hihglight](https://user-images.githubusercontent.com/1679820/215071666-2204560b-8425-4ec8-8f5f-59520edeea82.png)
+
 2) Install and configure the rawocop in your preferred Windows computer. 
 3) Make sure to configure the rawocop "Move files from" where the QSample RAW files are stored. 
 4) Enable the "Append database to QSample" checkbox. 
