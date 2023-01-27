@@ -60,7 +60,8 @@ And add a new column labeled as "Database":
 
 ![Screenshot from 2023-01-27 12-12-26](https://user-images.githubusercontent.com/1679820/215072898-693a7bc0-8042-4fef-b02a-64679bd3960c.png)
 
-So when you planify the queue, **you must fill in the "Database" for the files you want to monitor within the QSample**, with the name defined in [the database folder of QSample](https://github.com/proteomicsunitcrg/atlas/blob/354cdb11674dd6f33b3c04c1a0b068be0e8b5855/conf/defaultlab.config#L9). For instance, if the FASTA is in the folder `/home/username/databases/SP_human/current/sp_human_04_2023.fasta`, you'll put in the Thermo Scientific XCalibur software the "SP_Human". 
+![warning](https://user-images.githubusercontent.com/1679820/215093357-67e20992-0885-4511-aed9-97153fdd8dd3.png)
+ So when you planify the queue, **you must fill in the "Database" for the files you want to monitor within the QSample**, with the name defined in [the database folder of QSample](https://github.com/proteomicsunitcrg/atlas/blob/354cdb11674dd6f33b3c04c1a0b068be0e8b5855/conf/defaultlab.config#L9). For instance, if the FASTA is in the folder `/home/username/databases/SP_human/current/sp_human_04_2023.fasta`, you'll put in the Thermo Scientific XCalibur software the "SP_Human". 
 
 ![xcalibur_hihglight](https://user-images.githubusercontent.com/1679820/215071666-2204560b-8425-4ec8-8f5f-59520edeea82.png)
 
