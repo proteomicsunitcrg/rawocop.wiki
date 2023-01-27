@@ -64,7 +64,7 @@ So when you planify the queue, **you must fill in the "Database" for the files y
 
 ![xcalibur_hihglight](https://user-images.githubusercontent.com/1679820/215071666-2204560b-8425-4ec8-8f5f-59520edeea82.png)
 
-2) Install and configure the rawocop in your preferred Windows computer. 
+2) [Install and configure](https://github.com/proteomicsunitcrg/rawocop/wiki#installation) the rawocop in your preferred Windows computer. 
 3) Make sure to configure the rawocop "Move files from" where the QSample RAW files are stored. 
 4) Enable the "Append database to QSample" checkbox. 
 5) Operate the rawocop as described in this documentation.  
